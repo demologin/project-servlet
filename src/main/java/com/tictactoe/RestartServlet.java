@@ -15,3 +15,4 @@ public class RestartServlet extends HttpServlet {
         resp.sendRedirect("/start");
     }
 }
+
